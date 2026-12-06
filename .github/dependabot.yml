@@ -4,6 +4,7 @@ updates:
   # Weekly: more often would drown the pull requests that matter, less often would let a fix wait.
   # objc2, block2, objc2-foundation and objc2-contacts are released together and require each other's versions: they move in one group, or the resolution fails (checked against objc2 0.6.5 and its frameworks 0.3.2, October 2026).
   - package-ecosystem: cargo
+    rebase-strategy: disabled
     directory: /
     schedule:
       interval: weekly
@@ -22,6 +23,7 @@ updates:
 
   # Unpinned actions are an attack surface people forget. Once a month is enough: they move little.
   - package-ecosystem: github-actions
+    rebase-strategy: disabled
     directory: /
     schedule:
       interval: monthly
